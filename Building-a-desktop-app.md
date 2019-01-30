@@ -1,6 +1,6 @@
 This is the guide for building the D&D Beyond app for your PC/Mac.
 
-# Download and setup Nativefier
+## Download and setup Nativefier
 First you need to setup [Nativefier](https://github.com/jiahaog/nativefier).
 
 As described by Nativefier project:
